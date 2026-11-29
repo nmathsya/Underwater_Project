@@ -112,4 +112,4 @@ def run_demo(image_path, use_gamma=False, use_sharpen=False):
 
 
 if __name__ == "__main__":
-  run_demo("underwater_test_1.png", use_gamma=False, use_sharpen=True)
+  run_demo("underwater_test_2.png", use_gamma=False, use_sharpen=True)
